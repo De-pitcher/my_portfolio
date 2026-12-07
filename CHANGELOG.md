@@ -13,7 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed - Featured Project Milestones & Releases ✅
 
-#### ScriptureLive (`v0.8.0` Release Update)
+#### Scale Worship (formerly ScriptureLive) (`v0.8.0` Release Update)
+- Rebranded project to **Scale Worship (formerly ScriptureLive)** and promoted to Top 4 featured projects (`order: 4`).
 - Updated project entry for the `v0.8.0` release (status updated from `Active MVP` to `Open Source`).
 - Added **Multi-Translation Phrase N-Gram Quote Matching Engine** and translation synchronization.
 - Added **Multi-Verse Coalescing & Stepping** and onboarding guides / Studio UI polish.
