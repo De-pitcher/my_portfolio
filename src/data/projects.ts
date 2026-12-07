@@ -43,6 +43,44 @@ export const projects: Project[] = [
   },
 
   {
+    id: "orchestrator-supervisor-reviewer",
+    slug: "orchestrator-supervisor-reviewer",
+    title: "Orchestrator-Supervisor-Reviewer (OSR)",
+    tagline: "Deterministic Multi-Agent Software Engineering Governance & Anti-Hallucination Framework",
+    description:
+      "A framework and Python CLI tool that lets any AI model act as the orchestrator, supervisor, and reviewer of a software project across any stack, while a deterministic script—not the AI's own say-so—verifies code against allowed files, assertion counts, test passes, and AST structural integrity.",
+    category: ["ai-ml", "backend", "open-source"],
+    tags: ["Python", "AI Agents", "Automated Evaluation", "CLI", "Governance", "CI/CD", "Quality Gates"],
+    thumbnail: "/projects/ai-dev-thumb.jpg",
+    images: ["/projects/ai-dev-1.jpg"],
+    techStack: [
+      { name: "Python 3.8+", category: "backend", icon: "python" },
+      { name: "GitHub Actions CI", category: "devops" },
+      { name: "Antigravity Hooks", category: "other" },
+      { name: "AST Verification", category: "other" },
+      { name: "Pytest", category: "other" },
+    ],
+    features: [
+      "Deterministic verification tool (osr verify) running real compiler, linter, and test suites",
+      "Strict allowed_files diff boundary snapshots preventing silent scope creep and code truncation",
+      "Anti-hallucination citation checks requiring AI code reviews to cite verifiable file:line code snippets",
+      "Assertion-count and skip-marker audit preventing agents from weakening test suites",
+      "Layered failure triage and work fingerprinting to invalidate stale approvals on post-review edits",
+      "Standard-library Python CLI implementation with zero third-party dependencies",
+    ],
+    outcomes: [
+      "100% mechanical gating where no unverified claims by AI models can pass without execution proof",
+      "Zero-dependency portable CLI with automated GitHub Actions CI/CD test suite",
+      "Eliminates silent regressions and fake PR approvals in autonomous coding loops",
+    ],
+    githubUrl: "https://github.com/De-pitcher/orchestrator-supervisor-reviewer",
+    isFeatured: true,
+    isNDAProtected: false,
+    status: "Open Source",
+    order: 2,
+  },
+
+  {
     id: "novu-contributions",
     slug: "novu-contributions",
     title: "Novu Open-Source Core Contributions",
@@ -75,7 +113,44 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: false,
     status: "Open Source",
-    order: 2,
+    order: 3,
+  },
+
+  {
+    id: "libredb-contributions",
+    slug: "libredb-contributions",
+    title: "LibreDB Studio Open-Source Core Contributions",
+    tagline: "In-Browser SQL IDE for PostgreSQL & Modern Databases (4 Upstream Merged PRs)",
+    description:
+      "Core open-source contributor to LibreDB Studio (in-browser, self-hosted SQL IDE listed in the official PostgreSQL catalogue). Engineered independent temperature and topP sampling for custom Anthropic Claude endpoints, enhanced LibSQL provider capabilities, and signposted multi-user/OIDC workspace docs.",
+    category: ["backend", "ai-ml", "open-source"],
+    tags: ["TypeScript", "React", "PostgreSQL", "LibSQL", "Anthropic Claude", "Helm", "Open Source"],
+    thumbnail: "/projects/ems-thumb.jpg",
+    images: [],
+    techStack: [
+      { name: "TypeScript", category: "frontend", icon: "typescript" },
+      { name: "React", category: "frontend", icon: "react" },
+      { name: "PostgreSQL & LibSQL", category: "database", icon: "postgresql" },
+      { name: "Anthropic Claude API", category: "other" },
+      { name: "Helm & Docker", category: "devops" },
+    ],
+    features: [
+      "Engineered independent temperature and topP sampling for custom Claude AI model-tuning overlays (PR #951 merged upstream)",
+      "Authored comprehensive capabilities, error-handling, and usage documentation for the LibSQL provider (PR #946 merged upstream)",
+      "Implemented multi-user and team workspace signposts in storage and OIDC enterprise documentation (PR #961 merged upstream)",
+      "Resolved absolute URL reference resolution for MFA security docs in Helm charts (PR #962 merged upstream)",
+      "Maintained strict adherence to project's 84+ unit test suite and oxc linter verification",
+    ],
+    outcomes: [
+      "Directly merged into official LibreDB Studio repository powering self-hosted database teams",
+      "Fixed Claude endpoint 400 rejection errors for AI-assisted SQL query generation",
+      "Improved developer onboarding and provider extensibility for distributed SQLite/LibSQL databases",
+    ],
+    githubUrl: "https://github.com/libredb/libredb-studio/pull/951",
+    isFeatured: true,
+    isNDAProtected: false,
+    status: "Open Source",
+    order: 4,
   },
 
   // 2. Production Enterprise & SaaS Systems
@@ -123,7 +198,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: true,
     status: "Production",
-    order: 3,
+    order: 5,
   },
 
   {
@@ -167,7 +242,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: true,
     status: "Production",
-    order: 4,
+    order: 6,
   },
 
   {
@@ -214,7 +289,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: true,
     status: "Production",
-    order: 5,
+    order: 7,
   },
 
   {
@@ -253,7 +328,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: true,
     status: "Production",
-    order: 6,
+    order: 8,
   },
 
   {
@@ -293,54 +368,46 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: false,
     status: "Open Source",
-    order: 7,
+    order: 9,
   },
 
   {
-    id: "match-dey-native",
-    slug: "match-dey-native",
-    title: "Match-Dey Sports Pitch Booking App",
-    tagline: "Cross-Platform Sports Venue Reservation Platform",
+    id: "scripturelive",
+    slug: "scripturelive",
+    title: "ScriptureLive - Real-Time Church Media Desktop Engine (v0.8.0)",
+    tagline: "Cross-Platform Native Desktop Speech-to-Scripture Engine with whisper.cpp, SQLite FTS5 & OBS/NDI",
     description:
-      "A sports pitch booking platform connecting players with venues for seamless reservations and match organization. Rebuilt with modern Flutter/Dart versions, featuring updated architecture and fully functional API endpoints.",
-    category: ["mobile", "fullstack"],
-    tags: ["Flutter", "Dart", "Firebase", "Google Maps", "REST API", "Clean Architecture"],
-    thumbnail: "/projects/match-dey-thumb.jpg",
-    images: ["/projects/match-dey-1.jpg", "/projects/match-dey-2.jpg"],
-    videos: ["/projects/match-dey-demo.mp4"],
+      "A high-performance native desktop application built with Rust and Tauri. Listens to live microphone/mixer audio, transcribes preaching locally via whisper.cpp, matches spoken quotes and Scripture references across multiple translations in real time, and renders dual-display, OBS, and NDI audience outputs.",
+    category: ["systems", "ai-ml", "open-source"],
+    tags: ["Rust", "Tauri", "whisper.cpp", "SQLite", "FTS5", "OBS/NDI", "Audio Processing", "Desktop App"],
+    thumbnail: "/projects/any2pdf-thumb.jpg",
+    images: [],
     techStack: [
-      { name: "Flutter", category: "mobile", icon: "flutter" },
-      { name: "Dart", category: "mobile" },
-      { name: "Firebase", category: "backend" },
-      { name: "Google Maps API", category: "frontend" },
-      { name: "REST APIs", category: "backend" },
-      { name: "GetIt", category: "mobile" },
-      { name: "Provider", category: "mobile" },
+      { name: "Rust", category: "backend", icon: "rust" },
+      { name: "Tauri", category: "frontend" },
+      { name: "whisper.cpp (whisper-rs)", category: "other" },
+      { name: "SQLite & FTS5", category: "database" },
+      { name: "CPAL Audio Engine", category: "other" },
+      { name: "OBS / NDI / SSE", category: "other" },
     ],
     features: [
-      "Modern Flutter/Dart version migration",
-      "Updated UI with latest Material Design",
-      "Fully functional API endpoints",
-      "Real-time pitch availability",
-      "Google Maps integration for venue location",
-      "User registration and authentication",
-      "Match booking and cancellation",
-      "Player profile management",
-      "Rating and review system",
+      "Real-time 16 kHz mono microphone and audio mixer capture across Windows and macOS via CPAL",
+      "100% on-device speech transcription using whisper.cpp without cloud latency or subscription fees",
+      "Multi-translation phrase n-gram quote matching engine and 66-book reference parser with multi-verse coalescing & stepping",
+      "Local SQLite database with FTS5 full-corpus index covering all 31,102 verses with instant retrieval and translation sync",
+      "Independent borderless secondary monitor projection plus OBS browser source, NDI broadcast, and live SSE theme synchronization",
     ],
     outcomes: [
-      "Successfully migrated legacy codebase to modern versions",
-      "All API endpoints functioning correctly",
-      "Improved app performance by 60%",
-      "Ready for production deployment",
+      "Zero cloud API dependencies or latency during live services",
+      "Instant Scripture verse display triggered automatically from speaker's voice in sub-second time",
+      "Production-grade v0.8.0 release with transparent OBS/NDI overlays, onboarding guides, and Studio UI polish",
     ],
-    githubUrl: "https://github.com/De-pitcher/Match-Dey.Native",
+    githubUrl: "https://github.com/De-pitcher/scripturelive-mvp",
     isFeatured: true,
     isNDAProtected: false,
-    status: "In Testing",
-    order: 8,
+    status: "Open Source",
+    order: 10,
   },
-
 
   {
     id: "pycatprint",
@@ -379,7 +446,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: false,
     status: "Open Source",
-    order: 9,
+    order: 11,
   },
 
   {
@@ -414,7 +481,53 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: false,
     status: "Open Source",
-    order: 10,
+    order: 12,
+  },
+
+  {
+    id: "match-dey-native",
+    slug: "match-dey-native",
+    title: "Match-Dey Sports Pitch Booking App",
+    tagline: "Cross-Platform Sports Venue Reservation Platform",
+    description:
+      "A sports pitch booking platform connecting players with venues for seamless reservations and match organization. Rebuilt with modern Flutter/Dart versions, featuring updated architecture and fully functional API endpoints.",
+    category: ["mobile", "fullstack"],
+    tags: ["Flutter", "Dart", "Firebase", "Google Maps", "REST API", "Clean Architecture"],
+    thumbnail: "/projects/match-dey-thumb.jpg",
+    images: ["/projects/match-dey-1.jpg", "/projects/match-dey-2.jpg"],
+    videos: ["/projects/match-dey-demo.mp4"],
+    techStack: [
+      { name: "Flutter", category: "mobile", icon: "flutter" },
+      { name: "Dart", category: "mobile" },
+      { name: "Firebase", category: "backend" },
+      { name: "Google Maps API", category: "frontend" },
+      { name: "REST APIs", category: "backend" },
+      { name: "GetIt", category: "mobile" },
+      { name: "Provider", category: "mobile" },
+    ],
+    features: [
+      "Modern Flutter/Dart version migration",
+      "Updated UI with latest Material Design",
+      "Fully functional API endpoints",
+      "Real-time pitch availability",
+      "Google Maps integration for venue location",
+      "User registration and authentication",
+      "Match booking, payment-details flow, pending booking resumption, and cancellation",
+      "Modernized Android Gradle Plugin (AGP) and Kotlin build toolchain",
+      "Player profile management",
+      "Rating and review system",
+    ],
+    outcomes: [
+      "Successfully migrated legacy codebase to modern versions",
+      "All API endpoints functioning correctly",
+      "Improved app performance by 60%",
+      "Ready for production deployment",
+    ],
+    githubUrl: "https://github.com/De-pitcher/Match-Dey.Native",
+    isFeatured: true,
+    isNDAProtected: false,
+    status: "In Testing",
+    order: 13,
   },
 
   {
@@ -455,7 +568,7 @@ export const projects: Project[] = [
     isFeatured: false,
     isNDAProtected: false,
     status: "Open Source",
-    order: 11,
+    order: 14,
   },
 
   {
@@ -491,7 +604,7 @@ export const projects: Project[] = [
     isFeatured: false,
     isNDAProtected: true,
     status: "Production",
-    order: 12,
+    order: 15,
   },
 
   {
@@ -530,7 +643,7 @@ export const projects: Project[] = [
     isFeatured: false,
     isNDAProtected: true,
     status: "Production",
-    order: 13,
+    order: 16,
   },
 
   {
@@ -568,6 +681,6 @@ export const projects: Project[] = [
     isFeatured: false,
     isNDAProtected: true,
     status: "Production",
-    order: 14,
+    order: 17,
   },
 ];
