@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-07
+
+> **Last Updated:** 2026-12-07
+
+### Changed - Featured Project Milestones & Releases ✅
+
+#### ScriptureLive (`v0.8.0` Release Update)
+- Updated project entry for the `v0.8.0` release (status updated from `Active MVP` to `Open Source`).
+- Added **Multi-Translation Phrase N-Gram Quote Matching Engine** and translation synchronization.
+- Added **Multi-Verse Coalescing & Stepping** and onboarding guides / Studio UI polish.
+- Added **OBS Browser Source, NDI Broadcast & Live SSE Theme Synchronization** with transparent canvas and custom template layout enforcement.
+
+#### Match-Dey Sports Pitch Booking App
+- Added **Payment-Details Wiring** and **Pending Booking Resumption** workflow.
+- Documented **Android Gradle Plugin (AGP) & Kotlin Toolchain Upgrade** and dead code cleanup.
+
 ## [0.9.0] - 2026-11-07
 
 ### Added - Production Showcase & Open-Source Engineering Expansion ✅
