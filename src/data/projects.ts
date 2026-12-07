@@ -150,7 +150,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: false,
     status: "Open Source",
-    order: 4,
+    order: 5,
   },
 
   // 2. Production Enterprise & SaaS Systems
@@ -198,7 +198,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: true,
     status: "Production",
-    order: 5,
+    order: 6,
   },
 
   {
@@ -242,7 +242,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: true,
     status: "Production",
-    order: 6,
+    order: 7,
   },
 
   {
@@ -289,7 +289,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: true,
     status: "Production",
-    order: 7,
+    order: 8,
   },
 
   {
@@ -328,7 +328,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: true,
     status: "Production",
-    order: 8,
+    order: 9,
   },
 
   {
@@ -368,13 +368,13 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: false,
     status: "Open Source",
-    order: 9,
+    order: 10,
   },
 
   {
     id: "scripturelive",
     slug: "scripturelive",
-    title: "ScriptureLive - Real-Time Church Media Desktop Engine (v0.8.0)",
+    title: "Scale Worship (formerly ScriptureLive) - Real-Time Church Media Desktop Engine (v0.8.0)",
     tagline: "Cross-Platform Native Desktop Speech-to-Scripture Engine with whisper.cpp, SQLite FTS5 & OBS/NDI",
     description:
       "A high-performance native desktop application built with Rust and Tauri. Listens to live microphone/mixer audio, transcribes preaching locally via whisper.cpp, matches spoken quotes and Scripture references across multiple translations in real time, and renders dual-display, OBS, and NDI audience outputs.",
@@ -406,7 +406,7 @@ export const projects: Project[] = [
     isFeatured: true,
     isNDAProtected: false,
     status: "Open Source",
-    order: 10,
+    order: 4,
   },
 
   {
