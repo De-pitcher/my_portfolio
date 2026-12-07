@@ -378,7 +378,7 @@ export const projects: Project[] = [
     tagline: "Cross-Platform Native Desktop Speech-to-Scripture Engine with whisper.cpp, SQLite FTS5 & OBS/NDI",
     description:
       "A high-performance native desktop application built with Rust and Tauri. Listens to live microphone/mixer audio, transcribes preaching locally via whisper.cpp, matches spoken quotes and Scripture references across multiple translations in real time, and renders dual-display, OBS, and NDI audience outputs.",
-    category: ["systems", "ai-ml", "open-source"],
+    category: ["systems", "ai-ml"],
     tags: ["Rust", "Tauri", "whisper.cpp", "SQLite", "FTS5", "OBS/NDI", "Audio Processing", "Desktop App"],
     thumbnail: "/projects/any2pdf-thumb.jpg",
     images: [],
@@ -402,10 +402,9 @@ export const projects: Project[] = [
       "Instant Scripture verse display triggered automatically from speaker's voice in sub-second time",
       "Production-grade v0.8.0 release with transparent OBS/NDI overlays, onboarding guides, and Studio UI polish",
     ],
-    githubUrl: "https://github.com/De-pitcher/scripturelive-mvp",
     isFeatured: true,
-    isNDAProtected: false,
-    status: "Open Source",
+    isNDAProtected: true,
+    status: "Production",
     order: 4,
   },
 
