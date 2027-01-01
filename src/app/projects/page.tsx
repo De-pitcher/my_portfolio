@@ -18,12 +18,14 @@ export default function ProjectsPage() {
   const [showNDAOnly, setShowNDAOnly] = useState(false);
 
   const filteredProjects = useMemo(() => {
-    return projects.filter((project) => {
-      const categoryMatch =
-        selectedCategory === "all" || project.category.includes(selectedCategory);
-      const ndaMatch = !showNDAOnly || project.isNDAProtected;
-      return categoryMatch && ndaMatch;
-    });
+    return [...projects]
+      .sort((a, b) => a.order - b.order)
+      .filter((project) => {
+        const categoryMatch =
+          selectedCategory === "all" || project.category.includes(selectedCategory);
+        const ndaMatch = !showNDAOnly || project.isNDAProtected;
+        return categoryMatch && ndaMatch;
+      });
   }, [selectedCategory, showNDAOnly]);
 
   return (

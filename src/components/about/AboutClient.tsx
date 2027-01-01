@@ -179,8 +179,8 @@ export function AboutStats() {
     >
       {[
         { label: "Years of Experience", value: "5+" },
-        { label: "Projects Delivered", value: "17+" },
-        { label: "Technologies Used", value: "20+" },
+        { label: "Projects Delivered", value: "18+" },
+        { label: "Technologies Used", value: "25+" },
       ].map((stat, index) => (
         <motion.div key={index} variants={itemVariants}>
           <div className="p-6 rounded-lg bg-foreground/5 border border-foreground/10">
