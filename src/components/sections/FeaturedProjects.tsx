@@ -8,8 +8,11 @@ import { Section } from "@/components/ui/Section";
 import Link from "next/link";
 import { projects } from "@/data/projects";
 
-// Get featured projects (isFeatured: true)
-const featuredProjects = projects.filter((p) => p.isFeatured).slice(0, 4);
+// Get featured projects (isFeatured: true), sorted by display order
+const featuredProjects = [...projects]
+  .filter((p) => p.isFeatured)
+  .sort((a, b) => a.order - b.order)
+  .slice(0, 4);
 
 const container = {
   hidden: { opacity: 0 },
@@ -39,8 +42,8 @@ export function FeaturedProjects() {
         >
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Featured Projects</h2>
           <p className="text-lg text-foreground/60 max-w-2xl mx-auto">
-            A selection of recent work showcasing enterprise solutions, mobile applications, and IoT
-            integrations.
+            A selection of recent work showcasing autonomous AI systems, local-first voice &amp; desktop
+            engineering, enterprise SaaS, and open-source tooling.
           </p>
         </motion.div>
 

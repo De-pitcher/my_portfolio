@@ -7,6 +7,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.11.0] - 2027-01-01
+
+> **Last Updated:** 2027-01-01
+
+### Added - New Featured Project & Major Ecosystem Upgrades ✅
+
+#### Cipher - Local-First Voice Control & Agent Supervisor (New Featured #1)
+- Added **Cipher** (`De-pitcher/cipher`) as the #1 featured open-source project.
+- Highlights offline CPU speech-to-text (Cohere Transcribe 2 Nano with Whisper fallback), local Ollama LLM inference, SQLite + MiniLM semantic project discovery, voice-supervised coding agents (Claude Code, Codex, OpenCode, Antigravity CLI), desktop/browser controls, and automatic privacy/air-gap routing.
+
+#### Orchestrator-Supervisor-Reviewer (OSR) `v0.3.2` Upgrade
+- Updated OSR to **v0.3.2** with 46+ architectural audit remediations.
+- Documented hash-chained append-only audit ledger (`.ai/ledger.jsonl`), external SHA-256 ledger anchoring (`osr anchor`), seam contract & SHA-256 payload fixture verification, unanchored-mock defense, adversarial review packs (`osr review-pack`), and Git/Antigravity hooks.
+
+#### Enterprise & Platform Upgrades (NDA-Compliant High-Level Highlights)
+- **Errandbou On-Demand Service Platform**: Updated with department-scoped RBAC, fail-closed malware-scanned private storage with metadata stripping, GDPR/iOS account erasure & retention workers, authoritative payment ledger filters, and dynamic weight-based pricing.
+- **Scale System & Scale OS**: Updated with AI-powered "Ask Business" conversational insights & forecasting, single-login executive period reports ("Wrapped"), and batch payroll scheduling.
+- **Flutter Scale Mobile & Desktop App**: Added automated Windows desktop installer builds with auto-versioning and idempotent offline SQLite migrations.
+- **Peregrine POS**: Updated to reflect offline-first Flutter + Web suite with atomic sync queue, SQLite corruption recovery, dead-letter queue management, and JWKS-verified executive reporting.
+
+### Fixed & Polished ✅
+- Sorted `FeaturedProjects` and `ProjectsPage` deterministically by `project.order` so Top 4 Featured Projects always match configured priority (`Cipher`, `OSR v0.3.2`, `agentcli`, `Scale Worship v0.8.0`).
+- Updated `skills.ts` (added Tauri Desktop, Local Speech AI, GitLab CI; promoted Rust to `advanced`) and `AboutStats` (`18+` projects, `25+` technologies).
+
 ## [0.10.0] - 2026-12-07
 
 > **Last Updated:** 2026-12-07
@@ -14,8 +38,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed - Featured Project Milestones & Releases ✅
 
 #### Scale Worship (formerly ScriptureLive) (`v0.8.0` Release Update)
-- Rebranded project to **Scale Worship (formerly ScriptureLive)** and promoted to Top 4 featured projects (`order: 4`).
-- Updated project entry for the `v0.8.0` release (status updated from `Active MVP` to `Open Source`).
+- Rebranded project to **Scale Worship (formerly ScriptureLive)**, marked as **NDA-protected** (`isNDAProtected: true`, removed public GitHub link), and promoted to Top 4 featured projects (`order: 4`).
+- Updated project entry for the `v0.8.0` release (status updated to `Production`).
 - Added **Multi-Translation Phrase N-Gram Quote Matching Engine** and translation synchronization.
 - Added **Multi-Verse Coalescing & Stepping** and onboarding guides / Studio UI polish.
 - Added **OBS Browser Source, NDI Broadcast & Live SSE Theme Synchronization** with transparent canvas and custom template layout enforcement.

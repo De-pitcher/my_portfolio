@@ -18,14 +18,16 @@ export const skills: Skill[] = [
   { name: "NestJS", category: "Backend", level: "expert" },
   { name: "Python", category: "Backend", level: "advanced", icon: "python" },
   { name: "FastAPI", category: "Backend", level: "advanced" },
-  { name: "Rust", category: "Systems", level: "intermediate", icon: "rust" },
+  { name: "Rust", category: "Systems", level: "advanced", icon: "rust" },
+  { name: "Tauri Desktop", category: "Systems", level: "advanced" },
   { name: "Express", category: "Backend", level: "expert" },
   { name: "REST & WebSockets", category: "Backend", level: "expert" },
   
   // AI & Agentic Systems
   { name: "AI Agents & Autonomous Loops", category: "AI/ML", level: "expert" },
   { name: "Model Context Protocol (MCP)", category: "AI/ML", level: "expert" },
-  { name: "Ollama / Local LLMs", category: "AI/ML", level: "advanced" },
+  { name: "Ollama & Local LLMs", category: "AI/ML", level: "advanced" },
+  { name: "Local Speech AI (Whisper / Cohere)", category: "AI/ML", level: "advanced" },
   { name: "RAG & Vector Search", category: "AI/ML", level: "advanced" },
   
   // Database & Cache
@@ -37,7 +39,7 @@ export const skills: Skill[] = [
   { name: "SQLite", category: "Database", level: "expert" },
   
   // DevOps & Tools
-  { name: "Git & GitHub Actions", category: "DevOps", level: "expert", icon: "git" },
+  { name: "GitHub Actions & GitLab CI", category: "DevOps", level: "expert", icon: "git" },
   { name: "Docker & Containerization", category: "DevOps", level: "advanced" },
   { name: "Jenkins & CI/CD Pipelines", category: "DevOps", level: "advanced" },
   { name: "AWS / Render / Vercel", category: "DevOps", level: "advanced" },
